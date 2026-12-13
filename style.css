@@ -2,10 +2,10 @@
 
 :root {
   --black: #0a0a0f;
-  --dark-bg: #0d0710;        
+  --dark-bg: #0d0710;
   --dark-bg-2: #15091f;
   --white: #ffffff;
-  --muted: #b9b4c2;         
+  --muted: #b9b4c2;
   --accent-green: #7cff6b;
   --accent-pink: #ff8fd6;
   --accent-gold: #ffcf7a;
@@ -255,6 +255,49 @@ ul {
 .tickets-more {
   flex: 0 0 auto;
   align-self: center;
+}
+
+.site-footer {
+  background: var(--black);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 32px 0 24px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-buttons .btn {
+  padding: 10px 22px;
+  font-size: 0.75rem;
+}
+
+.partners {
+  text-align: center;
+}
+
+.partners p {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  margin-bottom: 14px;
 }
 
 .partners-marquee {
