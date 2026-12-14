@@ -151,6 +151,10 @@ ul {
   border-bottom: 2px solid var(--black);
 }
 
+.nav-links .btn-outline-dark {
+  margin-left: 16px;
+}
+
 .hero {
   min-height: 640px;
   display: flex;
@@ -189,34 +193,68 @@ ul {
 
 .highlights {
   background: var(--dark-bg);
-  padding: 56px 0;
+  padding: 72px 0;
 }
 
 .highlights-header {
   display: flex;
   flex-direction: column;
-  margin-bottom: 24px;
+  margin-bottom: 32px;
 }
 
 .highlights-header h2 {
-  font-size: 1.6rem;
+  font-size: 2.4rem;
   font-weight: 700;
 }
 
-.highlight-scroll {
-  display: flex;
-  gap: 16px;
-  overflow-x: auto;
-  padding-bottom: 8px;
-  scrollbar-width: thin;
+.highlights-subtext {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 1rem;
 }
 
-.highlight-scroll img {
-  width: 260px;
-  height: 170px;
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.highlight-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.highlight-card img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  border-radius: 10px;
-  flex-shrink: 0;
+  transition: transform 0.4s ease;
+}
+
+.highlight-card:hover img {
+  transform: scale(1.05);
+}
+
+.highlight-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px;
+  background: linear-gradient(to top, rgba(0,0,0,0.9) 10%, rgba(0,0,0,0.35) 60%, rgba(0,0,0,0) 100%);
+}
+
+.highlight-overlay h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.highlight-overlay p {
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
 .tickets-section {
@@ -324,7 +362,10 @@ ul {
 @media (max-width: 720px) {
   .container { padding: 0 20px; }
   .nav-links { gap: 14px; font-size: 0.7rem; }
+  .nav-links .btn-outline-dark { margin-left: 0; }
   .hero { min-height: 480px; }
   .tickets-header h1 { font-size: 2.2rem; }
   .footer-top { flex-direction: column; align-items: flex-start; }
+  .highlight-grid { grid-template-columns: 1fr; }
+  .highlights-header h2 { font-size: 1.8rem; }
 }
