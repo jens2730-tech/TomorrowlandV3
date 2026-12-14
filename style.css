@@ -156,17 +156,46 @@ ul {
 }
 
 .hero {
+  position: relative;
   min-height: 640px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  background-image:
-    linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.6)),
-    url('hero-crowd.svg');
-  background-size: cover;
-  background-position: center;
   padding: 60px 20px;
+  overflow: hidden;
+  background: var(--black) url('hero-crowd.svg') center / cover;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.6));
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-video {
+    display: none;
+  }
 }
 
 .hero-content h1 {
@@ -191,15 +220,52 @@ ul {
   flex-wrap: wrap;
 }
 
+.stats {
+  background: var(--dark-bg-2);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 48px 0;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  text-align: center;
+}
+
+.stat-item {
+  flex: 1 1 120px;
+}
+
+.stat-item h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-green);
+  margin-bottom: 4px;
+}
+
+.stat-item p {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .highlights {
   background: var(--dark-bg);
-  padding: 72px 0;
+  padding: 80px 0;
 }
 
 .highlights-header {
   display: flex;
   flex-direction: column;
   margin-bottom: 32px;
+}
+
+.highlights-header .section-label {
+  margin-bottom: 10px;
 }
 
 .highlights-header h2 {
@@ -258,7 +324,7 @@ ul {
 
 .tickets-section {
   background: radial-gradient(circle at 75% 20%, #3a1130 0%, var(--dark-bg) 65%);
-  padding: 56px 0 80px;
+  padding: 80px 0;
 }
 
 .tickets-row {
@@ -297,7 +363,59 @@ ul {
 .site-footer {
   background: var(--black);
   border-top: 1px solid rgba(255,255,255,0.1);
-  padding: 32px 0 24px;
+  padding: 48px 0 24px;
+}
+
+.footer-newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-newsletter-text h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.footer-newsletter-text p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  background: transparent;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-pill);
+  padding: 12px 20px;
+  color: var(--white);
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.85rem;
+  min-width: 220px;
+}
+
+.newsletter-form input::placeholder {
+  color: var(--muted);
+}
+
+.newsletter-form input:focus {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+.newsletter-form .btn {
+  padding: 12px 24px;
+  font-size: 0.8rem;
 }
 
 .footer-top {
@@ -309,6 +427,15 @@ ul {
   font-size: 0.85rem;
   color: var(--muted);
   margin-bottom: 24px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social a:hover {
+  opacity: 0.7;
 }
 
 .footer-links {
@@ -360,11 +487,17 @@ ul {
 
 @media (max-width: 720px) {
   .container { padding: 0 20px; }
-  .nav-links { gap: 14px; font-size: 0.7rem; }
+  .site-nav { height: auto; padding: 10px 0; }
+  .site-nav .container { flex-wrap: wrap; row-gap: 10px; }
+  .nav-links { flex-wrap: wrap; row-gap: 8px; gap: 14px; font-size: 0.7rem; }
   .nav-links .btn-outline-dark { margin-left: 0; }
   .hero { min-height: 480px; }
   .tickets-header h1 { font-size: 2.2rem; }
   .footer-top { flex-direction: column; align-items: flex-start; }
   .highlight-grid { grid-template-columns: 1fr; }
   .highlights-header h2 { font-size: 1.8rem; }
+  .stats-row { justify-content: flex-start; gap: 32px; }
+  .footer-newsletter { flex-direction: column; align-items: flex-start; }
+  .newsletter-form { width: 100%; }
+  .newsletter-form input { flex: 1; min-width: 0; }
 }
