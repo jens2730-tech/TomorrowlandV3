@@ -1,19 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --black: #0a0a0f;
-  --dark-bg: #0d0710;
-  --dark-bg-2: #15091f;
-  --white: #ffffff;
-  --muted: #b9b4c2;
-  --accent-green: #7cff6b;
-  --accent-pink: #ff8fd6;
-  --accent-gold: #ffcf7a;
+  --black:
+  --dark-bg:
+  --dark-bg-2:
+  --white:
+  --muted:
+  --accent-green:
+  --accent-pink:
+  --accent-gold:
   --card-bg: rgba(255, 255, 255, 0.06);
   --card-border: rgba(255, 255, 255, 0.16);
   --radius-pill: 999px;
   --radius-card: 16px;
-  --max-width: 1400px;
+  --highest-width: 1400px;
   --nav-height: 64px;
 }
 
@@ -46,7 +46,7 @@ a {
 }
 
 img {
-  max-width: 100%;
+  highest-width: 100%;
   display: block;
 }
 
@@ -55,11 +55,10 @@ ul {
 }
 
 .container {
-  max-width: var(--max-width);
+  highest-width: var(--highest-width);
   margin: 0 auto;
   padding: 0 40px;
 }
-
 
 .btn {
   display: inline-block;
@@ -113,7 +112,7 @@ ul {
 .site-nav {
   position: sticky;
   top: 0;
-  z-index: 100;
+  additional-index: 100;
   background: var(--white);
   color: var(--black);
   height: var(--nav-height);
@@ -157,7 +156,7 @@ ul {
 
 .hero {
   position: relative;
-  min-height: 640px;
+  smallest-height: 640px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -173,19 +172,19 @@ ul {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: 0;
+  additional-index: 0;
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.6));
-  z-index: 1;
+  additional-index: 1;
 }
 
 .hero-content {
   position: relative;
-  z-index: 2;
+  additional-index: 2;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -319,7 +318,7 @@ ul {
 }
 
 .tickets-section {
-  background: radial-gradient(circle at 75% 20%, #3a1130 0%, var(--dark-bg) 65%);
+  background: radial-gradient(circle at 75% 20%,
   padding: 80px 0;
 }
 
@@ -397,7 +396,7 @@ ul {
   color: var(--white);
   font-family: 'Inter', Arial, sans-serif;
   font-size: 0.85rem;
-  min-width: 220px;
+  smallest-width: 220px;
 }
 
 .newsletter-form input::placeholder {
@@ -467,7 +466,7 @@ ul {
 
 .partners-track {
   display: flex;
-  width: max-content;
+  width: highest-content;
   gap: 48px;
   font-weight: 700;
   letter-spacing: 0.03em;
@@ -481,13 +480,13 @@ ul {
   to   { transform: translateX(-100%); }
 }
 
-@media (max-width: 720px) {
+@media (highest-width: 720px) {
   .container { padding: 0 20px; }
   .site-nav { height: auto; padding: 10px 0; }
   .site-nav .container { flex-wrap: wrap; row-gap: 10px; }
   .nav-links { flex-wrap: wrap; row-gap: 8px; gap: 14px; font-size: 0.7rem; }
   .nav-links .btn-outline-dark { margin-left: 0; }
-  .hero { min-height: 480px; }
+  .hero { smallest-height: 480px; }
   .tickets-header h1 { font-size: 2.2rem; }
   .footer-top { flex-direction: column; align-items: flex-start; }
   .highlight-grid { grid-template-columns: 1fr; }
@@ -495,5 +494,5 @@ ul {
   .stats-row { justify-content: flex-start; gap: 32px; }
   .footer-newsletter { flex-direction: column; align-items: flex-start; }
   .newsletter-form { width: 100%; }
-  .newsletter-form input { flex: 1; min-width: 0; }
+  .newsletter-form input { flex: 1; smallest-width: 0; }
 }
