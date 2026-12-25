@@ -16,50 +16,53 @@
 </head>
 <body>
 
-  <header class="site-nav">
-    <div class="container">
-      <a href="index.html" class="nav-logo">Tomorrowland</a>
-      <nav class="nav-links">
+  <!-- sticky top bar, always nagging you to buy tickets -->
+  <header class="main-navbar">
+    <div class="page-frame">
+      <a href="index.html" class="logo-mark">Tomorrowland</a>
+      <nav class="nav-menu">
         <a href="#">Lineup</a>
         <a href="#">Stages</a>
         <a href="#">Travel</a>
         <a href="#">FAQ</a>
-        <a href="#tickets" class="btn btn-outline-dark">Get Tickets</a>
+        <a href="#snag-a-pass" class="cta-pill cta-pill--ghost-dark">Get Tickets</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
-    <video class="hero-video" autoplay muted loop playsinline poster="hero-crowd.svg">
+  <!-- big moody video section, the "wow" moment -->
+  <section class="main-stage-hero">
+    <video class="hero-bg-video" autoplay muted loop playsinline poster="hero-crowd.svg">
       <source src="hero-video.mp4" type="video/mp4">
     </video>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
+    <div class="hero-dark-veil"></div>
+    <div class="hero-text-block">
       <h1>Consciencia 2026</h1>
-      <p class="hero-dates">17–18 &amp; 24–26 July 2026 · Boom, Belgium</p>
-      <div class="hero-buttons">
-        <a href="#tickets" class="btn btn-solid">Buy Tickets</a>
-        <a href="#" class="btn btn-outline">Watch Trailer</a>
+      <p class="hero-date-stamp">17–18 &amp; 24–26 July 2026 · Boom, Belgium</p>
+      <div class="hero-cta-row">
+        <a href="#snag-a-pass" class="cta-pill cta-pill--solid">Buy Tickets</a>
+        <a href="#" class="cta-pill cta-pill--ghost">Watch Trailer</a>
       </div>
     </div>
   </section>
 
-  <section class="stats">
-    <div class="container">
-      <div class="stats-row">
-        <div class="stat-item">
+  <!-- brag numbers, nobody reads these but they look good -->
+  <section class="headcount-strip">
+    <div class="page-frame">
+      <div class="headcount-row">
+        <div class="headcount-stat">
           <h3>400K+</h3>
           <p>Attendees</p>
         </div>
-        <div class="stat-item">
+        <div class="headcount-stat">
           <h3>78</h3>
           <p>Countries</p>
         </div>
-        <div class="stat-item">
+        <div class="headcount-stat">
           <h3>15</h3>
           <p>Stages</p>
         </div>
-        <div class="stat-item">
+        <div class="headcount-stat">
           <h3>3</h3>
           <p>Days</p>
         </div>
@@ -67,128 +70,28 @@
     </div>
   </section>
 
-  <section class="highlights">
-    <div class="container">
-      <div class="highlights-header">
-        <p class="section-label">Lineup</p>
+  <section class="lineup-spotlight">
+    <div class="page-frame">
+      <div class="lineup-intro">
+        <p class="eyebrow-tag">Lineup</p>
         <h2>Lineup Highlights</h2>
-        <p class="highlights-subtext">Four stages, three days, one unforgettable lineup.</p>
+        <p class="lineup-blurb">Four stages, three days, one unforgettable lineup.</p>
       </div>
 
-      <div class="highlight-grid">
+      <div class="performer-grid">
 
-        <div class="highlight-card">
+        <div class="performer-card">
           <img src="noiseporn-JNuKyKXLh8U-unsplash.jpg" alt="Festival-goer filming the stage on their phone">
-          <div class="highlight-caption">
+          <div class="performer-info">
             <h3>Armin van Buuren</h3>
             <p>Stage TBA · TBA</p>
           </div>
         </div>
 
-        <div class="highlight-card">
+        <div class="performer-card">
           <img src="adedotun-adegborioye-xdC1UrzmYiA-unsplash.jpg" alt="Performers on the main stage under blue spotlights">
-          <div class="highlight-caption">
+          <div class="performer-info">
             <h3>Martin Garrix</h3>
             <p>Stage TBA · TBA</p>
           </div>
         </div>
-
-        <div class="highlight-card">
-          <img src="a-j-A_0C42zmz1Q-unsplash.jpg" alt="Festival stage lighting">
-          <div class="highlight-caption">
-            <h3>Charlotte de Witte</h3>
-            <p>Stage TBA · TBA</p>
-          </div>
-        </div>
-
-        <div class="highlight-card">
-          <img src="zachary-smith-wahZ_EpEOmw-unsplash.jpg" alt="Crowd with hands raised under falling confetti">
-          <div class="highlight-caption">
-            <h3>Afrojack</h3>
-            <p>Stage TBA · TBA</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="tickets-section" id="tickets">
-    <div class="container">
-      <p class="section-label">Tickets &gt;</p>
-      <br>
-      <div class="tickets-row" style="margin-top: 20px;">
-
-        <div class="ticket-card">
-          <h3>1 Day Pass</h3>
-          <p class="price">From $138</p>
-          <a href="#" class="btn btn-solid">Select</a>
-        </div>
-
-        <div class="ticket-card">
-          <h3>Full Festival Pass</h3>
-          <p class="price">From $327</p>
-          <a href="#" class="btn btn-solid">Select</a>
-        </div>
-
-        <div class="ticket-card">
-          <h3>DreamVille / VIP</h3>
-          <p class="price">From $140</p>
-          <a href="#" class="btn btn-solid">Select</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-newsletter">
-        <div class="footer-newsletter-text">
-          <h3>Stay in the loop</h3>
-          <p>Lineup drops, ticket phases, and travel info straight to your inbox.</p>
-        </div>
-        <form class="newsletter-form">
-          <input type="email" placeholder="Your email address" required>
-          <button type="submit" class="btn btn-solid">Sign Up</button>
-        </form>
-      </div>
-
-      <div class="footer-top">
-        <p>&copy; 2026 Tomorrowland</p>
-        <div class="footer-buttons">
-          <a href="#" class="btn btn-outline">Calendar</a>
-          <a href="#" class="btn btn-outline">More Info</a>
-        </div>
-        <div class="footer-social">
-          <a href="#">Instagram</a>
-          <a href="#">TikTok</a>
-          <a href="#">YouTube</a>
-        </div>
-        <div class="footer-links">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="#">Contact</a>
-        </div>
-      </div>
-      <div class="partners">
-        <p>Official Partners</p>
-
-        <div class="partners-marquee">
-          <div class="partners-track">
-            <span>MediaMarkt</span>
-            <span>Saturn</span>
-            <span>Snapdragon</span>
-            <span>KuCoin</span>
-            <span>TikTok</span>
-            <span>Anker</span>
-            <span>Adidas</span>
-            <span>BMW</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-</body>
-</html>
